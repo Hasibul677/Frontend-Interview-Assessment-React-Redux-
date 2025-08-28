@@ -1,0 +1,5 @@
+[
+  { "id": 1001, "customer": "Alice Chen", "amount": 49.99, "status": "pending" },
+  { "id": 1002, "customer": "Brian Kim", "amount": 89.50, "status": "pending" },
+  { "id": 1003, "customer": "Carlos Diaz", "amount": 12.00, "status": "approved" }
+]

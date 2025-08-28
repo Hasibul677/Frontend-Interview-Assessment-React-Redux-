@@ -1,0 +1,4 @@
+[
+  { "id": "n1", "title": "Approval Request", "message": "Purchase #1001 awaiting approval", "time": "2m ago" },
+  { "id": "n2", "title": "Approval Request", "message": "Purchase #1002 awaiting approval", "time": "5m ago" }
+]

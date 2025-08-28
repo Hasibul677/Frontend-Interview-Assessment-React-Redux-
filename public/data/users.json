@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Alice Chen", "email": "alice@site.com", "status": "active" },
+  { "id": 2, "name": "Brian Kim", "email": "brian@site.com", "status": "active" },
+  { "id": 3, "name": "Carlos Diaz", "email": "carlos@site.com", "status": "suspended" }
+]

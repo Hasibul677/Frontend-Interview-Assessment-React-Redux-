@@ -1,0 +1,20 @@
+[
+  {
+    "id": 5001,
+    "name": "Demo Member",
+    "email": "member@example.com",
+    "points": 1200,
+    "lifetimePoints": 5600,
+    "tier": "Platinum",
+    "activity": ["+200 points at Acme Mart", "+50 points Daily Check-in", "-100 points Redeemed Voucher"]
+  },
+  {
+    "id": 5002,
+    "name": "Second Member",
+    "email": "second@member.com",
+    "points": 350,
+    "lifetimePoints": 1100,
+    "tier": "Silver",
+    "activity": ["+100 points at Fresh Foods"]
+  }
+]

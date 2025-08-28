@@ -1,0 +1,4 @@
+[
+  { "id": 1, "storeName": "SuperMart", "email": "contact@supermart.com", "tier": "Gold" },
+  { "id": 2, "storeName": "MegaShop", "email": "hello@megashop.com", "tier": "Silver" }
+]
