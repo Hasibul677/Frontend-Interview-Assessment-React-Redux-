@@ -148,8 +148,7 @@ export default function DynamicLogin() {
   return (
 <div className="max-w-md mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
   <div className="bg-gradient-to-r from-blue-500 to-purple-600 p-4 text-white text-center">
-    <h1 className="text-2xl font-bold">Welcome Back!</h1>
-    <p className="text-sm opacity-90">Sign in or create an account</p>
+    <h3 className="text-2xl font-bold">Sign in or Create an account</h3>
   </div>
   
   <div className="p-6">
